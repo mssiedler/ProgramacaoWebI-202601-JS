@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        .topo{display: flex;}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Combate SF2</h1>
+        <h4 id="h4Resultado">Quem Vence</h4>
+    </header>
+    <div class="topo">
+        <div>
+            <img id="img1">
+            <br>
+            <h4 id="h4Lutador1">Lutador</h2>
+        </div>
+        <div>
+            <img id="img2">
+            <br>
+            <h4 id="h4Lutador2">Lutador</h2>
+        </div>
+        <footer>
+            <button type="button" onclick="cDano()"
+            >Dano</button>
+            <button type="button" onclick="cForca()">
+                Força</button>
+            <button type="button" onclick="cVelocidade()">
+                Velocidade</button>
+            <button type="button" onclick="cResistencia()">
+                Resistência</button>
+        </footer>
+    </div>
+
+
+    <script src="sf2.js"></script>
+</body>
+</html>

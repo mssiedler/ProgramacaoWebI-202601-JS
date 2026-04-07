@@ -1,0 +1,7 @@
+.time{font-size: 110%; font-style: italic;}
+.logo{width: 200px;height: 200px;}
+div{margin-top: 30px;padding-left: 40px;}
+
+.container{display: flex; 
+    vertical-align:middle;
+     }
